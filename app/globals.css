@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FCFCFA; /* Madison Clean Off-White Background */
+  --foreground: #000000; /* Madison Solid Black Editorial Typography */
+  --titanium-starlight: #FFA63A; /* Madison Golden Orange Accent */
+  --titanium-silver: #4B4940; /* Madison Muted Charcoal */
+  --space-gray: #5C5A52; /* Madison Muted Body Text */
+  --dark-accent: #E6E0D4; /* Soft Warm Stone Division Border */
+  --apple-border: rgba(230, 224, 212, 0.6); /* Soft Warm Stone Border */
+}
+
+@theme inline {
+  --color-background: #FCFCFA;
+  --color-foreground: #000000;
+  --color-titanium-starlight: #FFA63A;
+  --color-titanium-silver: #4B4940;
+  --color-space-gray: #5C5A52;
+  --color-dark-accent: #E6E0D4;
+  --color-apple-border: rgba(230, 224, 212, 0.6);
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --font-serif-elegant: var(--font-playfair), serif;
+  --font-display-condensed: var(--font-oswald), sans-serif;
+}
+
+/* Base resets and smooth behavior */
+html, body {
+  background-color: #FCFCFA !important;
+  color: #000000;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: auto; /* Handled by Lenis */
+}
+
+/* Ethereal Cloudy Gradient backdrop - Madison clean tones */
+.cloud-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #FCFCFA 0%, #FAF6EE 50%, #F5F0E4 100%);
+  z-index: -20;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Floating soft cloudy orbs - Madison warm golden glows */
+.cloud-orb-1 {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 65vw;
+  height: 65vw;
+  background: radial-gradient(circle, rgba(255, 166, 58, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
+  filter: blur(80px);
+  animation: float-cloud-1 25s infinite alternate ease-in-out;
+}
+
+.cloud-orb-2 {
+  position: absolute;
+  bottom: 10%;
+  right: -5%;
+  width: 55vw;
+  height: 55vw;
+  background: radial-gradient(circle, rgba(92, 90, 82, 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+  filter: blur(100px);
+  animation: float-cloud-2 30s infinite alternate ease-in-out;
+}
+
+.cloud-orb-3 {
+  position: absolute;
+  top: 40%;
+  left: 25%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, rgba(245, 240, 228, 0.5) 0%, rgba(255, 255, 255, 0) 70%);
+  filter: blur(90px);
+  animation: float-cloud-3 20s infinite alternate ease-in-out;
+}
+
+@keyframes float-cloud-1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(8vw, 12vh) scale(1.1); }
+}
+
+@keyframes float-cloud-2 {
+  0% { transform: translate(0, 0) scale(1.05); }
+  100% { transform: translate(-12vw, -8vh) scale(0.95); }
+}
+
+@keyframes float-cloud-3 {
+  0% { transform: translate(0, 0) scale(0.95); }
+  100% { transform: translate(6vw, -10vh) scale(1.05); }
+}
+
+/* Custom WebGL backdrop styling */
+#canvas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -10;
+  pointer-events: none;
+}
+
+/* Custom premium scrollbar - Claude Warm Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E5E0D6;
+}
+::-webkit-scrollbar-thumb {
+  background: #B1ADA1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C96442;
+}
+
+/* Glassmorphism utility - Claude elegant vellum style */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(229, 224, 214, 0.7);
+}
+
+.glass-panel:hover {
+  border: 1px solid rgba(201, 100, 66, 0.2);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+/* Premium Claude-style cards with soft borders */
+.apple-card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 224, 214, 0.5);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.apple-card:hover {
+  border-color: rgba(201, 100, 66, 0.25);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 12px 30px rgba(140, 130, 115, 0.05);
+}
+
+/* Tactile 3D CSS Neumorphism utilities specifically for #F0ECE0 background */
+.neumorphic-3d-raised {
+  background: #F0ECE0;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 
+    6px 6px 14px rgba(181, 173, 161, 0.45), 
+    -6px -6px 14px rgba(255, 255, 255, 0.95);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.neumorphic-3d-raised:hover {
+  box-shadow: 
+    10px 10px 22px rgba(181, 173, 161, 0.55), 
+    -10px -10px 22px rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+}
+
+.neumorphic-3d-inset {
+  background: rgba(229, 224, 214, 0.35);
+  box-shadow: 
+    inset 4px 4px 8px rgba(181, 173, 161, 0.3), 
+    inset -4px -4px 8px rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(229, 224, 214, 0.4);
+}
+
+/* 3D Context parameters for nested elements */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Keyframes and Animations */
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 0.8; filter: drop-shadow(0 0 10px rgba(132, 117, 101, 0.05)); }
+  50% { transform: scale(1.02); opacity: 1; filter: drop-shadow(0 0 20px rgba(132, 117, 101, 0.12)); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 5s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 6s infinite ease-in-out;
+}
+
+/* Lenis CSS integration */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}

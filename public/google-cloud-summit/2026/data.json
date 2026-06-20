@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.35 PM (1).jpeg",
+    "title": "Similarity Search and AI Functions ()",
+    "description": "Presentation slide demonstrating a SQL-based vector similarity search using Google ML text embedding models, combined with an AI-driven filter function (`AI.IF`) via the Model Context Protocol (MCP) Hub to dynamically match user intent for wardrobe selection."
+  },
+  {
+    "id": 2,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.35 PM.jpeg",
+    "title": "Aria Runtime Dashboard",
+    "description": "An operational telemetry dashboard for 'Aria Runtime' showing live metrics, including 5,650/10,000 active agent sessions, a throughput of 250 RPS, a serverless agent scaling list, and a geographic agent distribution map for Delhi."
+  },
+  {
+    "id": 3,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.34 PM (1).jpeg",
+    "title": "Aria Runtime Agent Command Center",
+    "description": "An alternate or zoomed perspective of the Aria Runtime monitoring dashboard, detailing high-concurrency serverless execution, system telemetry, and container auto-scaling behaviors."
+  },
+  {
+    "id": 4,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.34 PM.jpeg",
+    "title": "BQML (Model Training, XGBoost)",
+    "description": "Presentation slide detailing BigQuery ML (BQML) code snippet used to create or replace an XGBoost classifier model (`aria.workout_recommender_model`) predicting a workout sequence based on historical user fitness data parameters."
+  },
+  {
+    "id": 5,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.32 PM.jpeg",
+    "title": "Inference Query (MCP Toolbox Yaml)",
+    "description": "Presentation slide highlighting a standard SQL inference script utilizing the `ML.PREDICT` function against a BQML model, incorporating conditional target average heart rate calculations via a conditional CASE statement."
+  },
+  {
+    "id": 6,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.31 PM.jpeg",
+    "title": "Hand-Drawn Portrait of Munisekhar",
+    "description": "A vibrant colored-pencil and ink sketch illustration of Munisekhar Udavalapati wearing a plaid shirt and event lanyards, superimposed over a detailed background of colorful flowerbeds and trees."
+  },
+  {
+    "id": 7,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.27 PM (2).jpeg",
+    "title": "Autonomous AI Era Architecture Diagram",
+    "description": "An illustrated architectural workflow slide tracking data synchronization across AlloyDB, BigQuery, MCP Toolboxes, and Model Armor security guards, visualizing the scaling orchestration of 10,000 isolated agents through Zero ETL pipelines."
+  },
+  {
+    "id": 8,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.27 PM (1).jpeg",
+    "title": "Google Cloud Summit Badge",
+    "description": "A close-up shot of an official attendee event badge from the Google Cloud Summit 'Builder Connect India' issued to Munisekhar Udavalapati from plutos one."
+  },
+  {
+    "id": 9,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.27 PM.jpeg",
+    "title": "Munisekhar at Google Cloud Summit India",
+    "description": "A casual, mid-angle photograph of attendee Munisekhar Udavalapati wearing his event badge at the Google Cloud Summit venue hallway alongside other attendees."
+  },
+  {
+    "id": 10,
+    "img": "WhatsApp Image 2026-06-18 at 9.40.26 PM (2).jpeg",
+    "title": "Scaffolding the Agent Command",
+    "description": "Presentation slide introducing an interactive selection flow for Insight Flow-AI, detailing capabilities such as project templates, deployment targets, CI/CD configuration, and session type definitions initiated via a CLI command."
+  }
+]

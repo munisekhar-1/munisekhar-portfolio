@@ -1,0 +1,327 @@
+{
+  "timelineData": [
+    {
+      "id": 1,
+      "type": "work",
+      "title": "Backend Developer",
+      "subtitle": "Plutos One (Fintech)",
+      "date": "Jan 2025 - Present",
+      "description": "Architecting core BBPS APIs integrated directly with NPCI for real-time consumer bill payments. Engineered scalable systems using NestJS, Java (Quarkus), and Kafka. Integrated queue-based retry systems (Kafka, BullMQ) and deployed fully containerized environments on GCP using Kubernetes, ensuring a 0% payment failure rate across production runs.",
+      "icon": "Briefcase",
+      "tags": ["NestJS", "Java", "Quarkus", "Kafka", "Kubernetes", "GCP", "BullMQ"]
+    },
+    {
+      "id": 2,
+      "type": "work",
+      "title": "MERN Stack Developer Intern",
+      "subtitle": "Brahmas Academy",
+      "date": "Dec 2023 - May 2024",
+      "description": "Developed and launched multi-tier web applications. Integrated JWT session structures and implemented secure, S3-bound asset management. Programmed responsive React layouts and automated API endpoints under Node.js / Express.js.",
+      "icon": "Star",
+      "tags": ["MongoDB", "Express.js", "React.js", "Node.js", "AWS S3", "JWT"]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Languages",
+      "categoryKey": "languages",
+      "accentColor": "text-white",
+      "icon": "Terminal",
+      "skills": [
+        { "name": "JavaScript", "proficiency": 95, "level": "Expert" },
+        { "name": "TypeScript", "proficiency": 92, "level": "Expert" },
+        { "name": "Java", "proficiency": 85, "level": "Advanced" }
+      ]
+    },
+    {
+      "title": "Backend Core",
+      "categoryKey": "backend",
+      "accentColor": "text-titanium-starlight",
+      "icon": "Zap",
+      "skills": [
+        { "name": "NestJS", "proficiency": 94, "level": "Expert" },
+        { "name": "Node.js", "proficiency": 92, "level": "Expert" },
+        { "name": "Express.js", "proficiency": 90, "level": "Advanced" },
+        { "name": "Quarkus", "proficiency": 80, "level": "Intermediate" }
+      ]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "categoryKey": "devops",
+      "accentColor": "text-white",
+      "icon": "Cloud",
+      "skills": [
+        { "name": "GCP (Google Cloud)", "proficiency": 85, "level": "Advanced" },
+        { "name": "Docker", "proficiency": 88, "level": "Advanced" },
+        { "name": "Kubernetes / K8s", "proficiency": 84, "level": "Advanced" },
+        { "name": "AWS S3 / EC2 / RDS", "proficiency": 82, "level": "Advanced" }
+      ]
+    },
+    {
+      "title": "Database Systems",
+      "categoryKey": "database",
+      "accentColor": "text-space-gray",
+      "icon": "Database",
+      "skills": [
+        { "name": "MongoDB", "proficiency": 90, "level": "Expert" },
+        { "name": "MySQL", "proficiency": 85, "level": "Advanced" },
+        { "name": "Sequelize & Mongoose", "proficiency": 88, "level": "Advanced" }
+      ]
+    },
+    {
+      "title": "Messaging & Queues",
+      "categoryKey": "queues",
+      "accentColor": "text-titanium-starlight",
+      "icon": "Mail",
+      "skills": [
+        { "name": "Kafka", "proficiency": 92, "level": "Expert" },
+        { "name": "BullMQ", "proficiency": 88, "level": "Advanced" },
+        { "name": "Queue Retry Logic", "proficiency": 95, "level": "Expert" }
+      ]
+    },
+    {
+      "title": "Frontend & UI",
+      "categoryKey": "frontend",
+      "accentColor": "text-white",
+      "icon": "Layout",
+      "skills": [
+        { "name": "React.js", "proficiency": 88, "level": "Advanced" },
+        { "name": "Next.js", "proficiency": 85, "level": "Advanced" },
+        { "name": "HTML & Vanilla CSS", "proficiency": 90, "level": "Advanced" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "type": "worked",
+      "category": "fintech",
+      "title": "NPCI BBPS API Gateway",
+      "companyOrRole": "Backend Developer @ Plutos One",
+      "duration": "Jan 2025 - Present",
+      "shortDesc": "High-availability Kafka microservice suite integrated with NPCI.",
+      "fullDesc": "Engineered a production-ready, highly secure API suite integrated with National Payments Corporation of India (NPCI) for Bharat Bill Payment System (BBPS). Utilized Kafka microservices to handle high-throughput queue requests and programmed sophisticated queue-based retry systems using NestJS and BullMQ, successfully reaching a 0% payment failure rate across continuous production operations.",
+      "tech": ["NestJS", "Kafka", "MongoDB", "Docker", "Kubernetes", "GCP", "BullMQ"],
+      "github": "https://github.com/munisekhar605",
+      "metrics": ["0% Transaction Failure Rate", "5x Increase in Pipeline Velocity", "Fully self-healing K8s replica pods"],
+      "architecture": "\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│  NPCI Gateway   │ ───> │  NestJS API   │ ───> │  Kafka Stream   │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n                                                         │\n                                                         ▼\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│   MongoDB DB    │ <─── │  BullMQ Pod   │ <─── │ Consumer Worker │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n      "
+    },
+    {
+      "id": 2,
+      "type": "worked",
+      "category": "fullstack",
+      "title": "Secure Session Management Hub",
+      "companyOrRole": "Developer @ Brahmas Academy",
+      "duration": "Dec 2023 - May 2024",
+      "shortDesc": "Cryptographic JWT authentication routing and AWS S3 binary streaming.",
+      "fullDesc": "Engineered robust secure authentication and multi-role user dashboards. Configured JWT authentication protocols alongside Node.js and Express backend routers. Built custom S3 multi-part streaming pipelines enabling administrators to securely store, catalog, and query corporate assets.",
+      "tech": ["MongoDB", "Express.js", "React.js", "Node.js", "AWS S3", "JWT"],
+      "github": "https://github.com/munisekhar605",
+      "metrics": ["Eliminated file upload routing blockages via S3 multi-part stream", "100% compliant cryptographic session authentications", "Sub-60ms API response latencies on protected routers"],
+      "architecture": "\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│ React Portal UI │ ───> │ Express JWT   │ ───> │ AWS S3 Stream   │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n                                                             │\n                                                             ▼\n┌─────────────────┐                             ┌─────────────────┐\n│  MongoDB Cluster│ <────────────────────────── │  Node.js Engine │\n└─────────────────┘                             └─────────────────┘\n      "
+    },
+    {
+      "id": 3,
+      "type": "personal",
+      "category": "fintech",
+      "title": "Secure Expense Tracker API",
+      "companyOrRole": "Personal Engineering",
+      "shortDesc": "Financial asset monitoring engine with JWT and Razorpay payment integration.",
+      "fullDesc": "Designed and implemented a bulletproof asset expense tracking backend with secure authentication via JSON Web Tokens (JWT). Built an interactive financial checkout system integrated with Razorpay gateway, allowing developers to manage custom budgets and export financial ledger statements.",
+      "tech": ["Node.js", "Express.js", "JWT", "Razorpay API", "MySQL", "Sequelize"],
+      "github": "https://github.com/munisekhar605/expense-tracker",
+      "metrics": ["Sub-50ms API routing latencies", "100% secure cryptographic transactions", "Detailed automated budgeting notifications"],
+      "architecture": "\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│  React Client   │ ───> │  JWT Auth API  │ ───> │  Express Router │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n                                                         │\n                                                         ▼\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│ MySQL DB Engine │ <─── │ Sequelize ORM │ <─── │  Razorpay Hook  │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n      "
+    },
+    {
+      "id": 4,
+      "type": "personal",
+      "category": "api",
+      "title": "WebSocket Group Chat Engine",
+      "companyOrRole": "Personal Engineering",
+      "shortDesc": "High-concurrency TCP room controls and messaging middleware.",
+      "fullDesc": "Designed a high-performance, real-time message broadcasting application. Used Socket.io for persistent TCP connections, allowing users to instantiate customized private rooms, toggle group moderators, and broadcast messages with media links instantly, avoiding network congestion.",
+      "tech": ["Socket.io", "React.js", "Node.js", "Express.js", "MongoDB"],
+      "github": "https://github.com/munisekhar605/group-chat-app",
+      "metrics": ["Persistent WebSocket channels", "Room-based event emission throttling", "Secure media-sharing database buffers"],
+      "architecture": "\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│ Multi-Client UI │ <───>│   Socket.io   │ <───>│ Express Server  │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n                                                         │\n                                                         ▼\n┌─────────────────┐                             ┌─────────────────┐\n│  Chat DB Logs   │ <───────────────────────────│ JWT Auth Verifier│\n└─────────────────┘                             └─────────────────┘\n      "
+    },
+    {
+      "id": 5,
+      "type": "personal",
+      "category": "api",
+      "title": "Geospatial AQI Visualizer",
+      "companyOrRole": "Personal Engineering",
+      "shortDesc": "Real-time geographical particles streaming driven by WAQI API.",
+      "fullDesc": "Built an interactive weather map pulling geo-located data. Integrated WAQI's APIs to stream pollution particles in real-time, displaying air quality metrics across beautifully styled interactive canvas charts using Chart.js.",
+      "tech": ["HTML5", "Vanilla CSS", "WAQI API", "Chart.js", "JavaScript"],
+      "github": "https://github.com/munisekhar605/aqi-tracker",
+      "metrics": ["Real-time geospatial geo-lookup", "Interactive canvas rendering", "Fully responsive data tables"],
+      "architecture": "\n┌─────────────────┐      ┌───────────────┐      ┌─────────────────┐\n│ Geolocated User │ ───> │  Fetch Engine │ ───> │  WAQI API JSON  │\n└─────────────────┘      └───────────────┘      └─────────────────┘\n                                                         │\n                                                         ▼\n┌─────────────────┐                             ┌─────────────────┐\n│ HTML Viewport   │ <────────────────────────── │  Chart.js Canvas │\n└─────────────────┘                             └─────────────────┘\n      "
+    }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "company": "Plutos One (Fintech)",
+      "role": "Backend Developer",
+      "period": "Jan 2025 - Present",
+      "location": "Bangalore, India",
+      "highlights": [
+        "Architected core BBPS (Bharat Bill Payment System) APIs integrated directly with NPCI for real-time consumer payment routing.",
+        "Built highly scalable microservices using NestJS, Java (Quarkus), and Apache Kafka.",
+        "Designed resilient queue-based message retry processors (Kafka, BullMQ) resulting in a 0% payment failure rate across production runs.",
+        "Containerized central ledger modules and automated multi-pod scaling deployments on GCP using Docker, Kubernetes, and K8s charts.",
+        "Programmed internal operational monitoring terminals using Next.js to aggregate live telemetry logs."
+      ],
+      "metrics": [
+        { "label": "Payment Failures", "value": "0.00%", "desc": "Under high-concurrency production spikes" },
+        { "label": "Daily Transactions", "value": "100k+", "desc": "Processed with sub-80ms backend response times" },
+        { "label": "API Latency Reduction", "value": "-45%", "desc": "Achieved via database query optimization and indexing" }
+      ],
+      "awards": [
+        "NPCI Core Integration Pioneer Award (Q1 2024)",
+        "Fintech Engine Optimizer Nomination (2025)"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Brahmas Academy",
+      "role": "MERN Stack Developer Intern",
+      "period": "Dec 2023 - May 2024",
+      "location": "Remote / Hybrid",
+      "highlights": [
+        "Engineered full-stack responsive student management and lesson catalog portals using MongoDB, Express.js, React, and Node.js.",
+        "Integrated token-based session protocols with JSON Web Tokens (JWT) to secure client session authentication.",
+        "Configured secure multipart file streaming systems with AWS S3 buckets to reduce server bandwidth costs.",
+        "Developed modular React components, seamlessly binding REST API endpoints."
+      ],
+      "metrics": [
+        { "label": "Asset Stream Rate", "value": "+30%", "desc": "Optimized using AWS S3 direct-upload threads" },
+        { "label": "Code Reusability", "value": "85%", "desc": "Maintained across 4 separate sub-applications" }
+      ]
+    }
+  ],
+  "myIdeas": [
+  {
+    "id": 5,
+    "title": "MedChain AI Diagnostics & EMR Gateway",
+    "type": "Healthcare AI Sandbox",
+    "category": "INTELLIGENT HEALTH",
+    "status": "PROTOTYPE",
+    "desc": "A containerized microservice that aggregates multi-hospital EMR data via FHIR APIs. Uses Gemini to analyze patient records, history, and diagnostics to generate structured treatment suggestions, completely automated within secure Docker pods.",
+    "techStack": ["Gemini API", "FastAPI", "Docker", "FHIR APIs", "PostgreSQL"],
+    "icon": "HeartPulse",
+    "metrics": "Multi-Hospital API Sync // Automated Diagnostic Summaries",
+    "consoleSnippet": "\n$ docker-compose up -d medchain-ai\n[SYSTEM] Starting MedChain Core Sync Engine...\n[API] Connected to Hospital Network Node [Apollo_FHIR_v4]\n[INGEST] Patient ID: P-88203. Syncing diagnostics & diet logs...\n[GEMINI] Analyzing historical records + diagnostic data points...\n[AI SUGGESTION] High risk of insulin spike. Recommended: Low-glycemic meal plan.\n[DOCKER] Isolated instance status: Healthy // Memory: 240MB\n      "
+  },
+  {
+    "id": 6,
+    "title": "GeoBuild AI: Civil Hazard & Weather Engine",
+    "type": "Geospatial AI Sandbox",
+    "category": "PREDICTIVE SPATIAL",
+    "status": "ACTIVE",
+    "desc": "An analytical platform for real estate builders and buyers. Scrapes geospatial, historical weather, soil stability, and structural fault data to evaluate land risk, generating an AI safety score and optimal structural recommendations for any specific location.",
+    "techStack": ["Python", "Gemini API", "Geopandas", "OpenWeather API", "Scrapy"],
+    "icon": "MapPin",
+    "metrics": "Real-time Weather Risk Analytics // 94% Hazard Accuracy Score",
+    "consoleSnippet": "\n$ python geobuild_eval.py --coords 12.9716,77.5946\n[GEO] Fetching soil and seismic structural fault lines...\n[WEATHER] Historical flood vectors loaded (15-year delta)\n[AI ENGINE] Processing data arrays through Gemini Vision & Text APIs...\n[SCORE] Location Rating: 8.7/10 (Low seismic risk, High summer heat stress)\n[RECOMMENDATION] Deploy insulated concrete forms & high-thermal-mass building design.\n      "
+  },
+  {
+    "id": 7,
+    "title": "Autonomous B2B Lead Hunting Scraper Engine",
+    "type": "Automation Sandbox",
+    "category": "INTELLIGENT SCRAPING",
+    "status": "COMPILING",
+    "desc": "An autonomous client-hunting web scraping infrastructure utilizing Selenium and AI. Safely bypasses anti-bot walls to extract corporate directories and uses LLMs to parse context, identify high-intent target clients, and automatically draft hyper-personalized cold outreach pitches.",
+    "techStack": ["Selenium", "Node.js", "Gemini Pro", "Puppeteer Stealth", "MongoDB"],
+    "icon": "Target",
+    "metrics": "1,000+ Domains Evaluated/Hr // Automated Context Filtering",
+    "consoleSnippet": "\n$ npm run hunt:leads\n[SCRAPER] Initializing headless Chrome clusters via Selenium...\n[NAVIGATE] Extracting B2B company registries... Bypass: 100% Success\n[INGEST] Found 50 target profiles in tech/logistics domain\n[AI PARSER] Evaluating client pain-points using Gemini API...\n[OUTBOUND] Match Found: Client 'LogiCorp'. Pitch generated: 'AI Ingestion Bottlenecks'.\n      "
+  },
+  {
+    "id": 8,
+    "title": "Gemini-Powered Smart Photo-Kiosk Micro-OS",
+    "type": "Hardware AI Sandbox",
+    "category": "HARDWARE EDGE",
+    "status": "STABLE",
+    "desc": "An interactive kiosk terminal system designed for malls and subways. Integrates edge camera inputs with Gemini to process physical headshots, style them using custom generative AI filters/frames, handle hardware payment callbacks, and dispatch print jobs for physical photographs or standard document photocopying.",
+    "techStack": ["Python", "Gemini Vision", "OpenCV", "Raspberry Pi", "Stripe API"],
+    "icon": "Camera",
+    "metrics": "Sub-5s Image Transformation // Edge Print-Spooler Callback",
+    "consoleSnippet": "\n$ systemctl status smart-kiosk.service\n[KIOSK] Terminal ID: METRO_MALL_04 initialized.\n[HARDWARE] USB Camera Feed online // Printer/Xerox Spooler: Ready\n[CAPTURE] User image captured successfully.\n[GEMINI] Applying custom 'Vintage Cyberpunk Frame' generative transformation...\n[PAYMENT] Webhook callback: $5.00 Payment Confirmed via RFID/Stripe\n[HARDWARE] Sending high-res raster stream to physical print/photocopy matrix...\n      "
+  },{
+    "id": 9,
+    "title": "EcoSort AI: Computer Vision & Robotic Waste Matrix",
+    "type": "Robotics & CV Sandbox",
+    "category": "SUSTAINABLE AI",
+    "status": "COMPILING",
+    "desc": "A high-speed industrial pipeline integrating edge CCTV streams with YOLOv8 and Gemini Vision. It classifies recycling composition streams (PET, HDPE, Cardboard, Hazards) in real-time, calculating diversion metrics and emitting coordinate vectors to physical pneumatic sorting arms.",
+    "techStack": ["YOLOv8", "OpenCV", "Python", "MQTT", "InfluxDB"],
+    "icon": "Trash2",
+    "metrics": "85-100 Picks/Min Vector Outputs // Real-time Landfill Divergence %",
+    "consoleSnippet": "\n$ python ecosort_pipeline.py --camera-feed /dev/video0\n[SYSTEM] Initializing EcoSort Core Ingestion Hub...\n[VISION] Camera Array Online: 60 FPS Conveyor Stream Detected\n[DETECT] Frame #1402: Object Found [Class: PET_Plastic_Bottle, Confidence: 98.4%]\n[ROBOTICS] Generating Delta-arm kinematic coordinates: X:142, Y:588\n[MQTT] Payload dispatched to sorting actuator grid over local broker\n[ANALYTICS] InfluxDB Updated // Batch Purity: 96.2% // Landfill Diverted: +0.04kg\n      "
+  } 
+],
+  "projectIdeas": [
+    {
+      "id": 1,
+      "title": "Decentralized Auth & Rate Limiting Gateway",
+      "phase": "Architecture Design",
+      "desc": "A distributed API gateway that manages JWT decryption and rate-limiting (Token Bucket algorithm) using synchronized Redis cluster hashes at the network edge. Restricts DDoS vector streams prior to hitting core database layers.",
+      "githubTarget": "https://github.com/munisekhar605/distributed-gateway"
+    },
+    {
+      "id": 2,
+      "title": "Automated Microservices Stress Testing Grid",
+      "phase": "Alpha Prototyping",
+      "desc": "A developer tool that generates hundreds of orchestrated Kubernetes jobs carrying custom headless REST clients. Designed to perform stress load tests on distributed transaction platforms, pushing queues (Kafka/BullMQ) to failure limits to track bottleneck metrics.",
+      "githubTarget": "https://github.com/munisekhar605/stress-testing-grid"
+    }
+  ],
+  "roadmaps": [
+    {
+      "id": 1,
+      "title": "Zero-ETL Real-Time BigQuery Sync",
+      "quarter": "Q3 2026",
+      "description": "Architecting a native pipeline from transaction microservices directly into BigQuery, skipping traditional batch processing to achieve continuous machine learning on BQML models.",
+      "tags": ["BigQuery", "GCP AlloyDB", "Kafka", "Data-Pipelines"]
+    },
+    {
+      "id": 2,
+      "title": "Isolated AI Agent Scaling Infrastructure",
+      "quarter": "Q4 2026",
+      "description": "Designing a serverless system that automatically instantiates isolated Dockerized execution nodes (agents) utilizing MCP toolboxes to interact securely with private API endpoints.",
+      "tags": ["Docker", "Kubernetes", "MCP Hub", "Model Armor"]
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": 1,
+      "title": "Scaling NPCI BBPS Gateway Integrations with Zero Failures",
+      "category": "#FINTECH",
+      "date": "May 25, 2026",
+      "readTime": "7 Min Read",
+      "summary": "In-depth engineering breakdown outlining transaction queues, database retry polling, and dual-layered Kafka pipelines to bypass server connection crashes.",
+      "content": "\n### The Challenge of NPCI BBPS Integrations\n\nIntegrating with the **National Payments Corporation of India (NPCI)** for the **Bharat Bill Payment System (BBPS)** presents unique engineering hurdles. During high-concurrency payment periods, downstream biller nodes can encounter spontaneous timeouts, causing traditional REST transactions to drop payments, resulting in consumer frustration.\n\nAt **Plutos One**, we architected a high-availability transaction pipeline capable of absorbing extreme connection crashes while guaranteeing a **0% payment failure rate** in production.\n\n---\n\n### Architectural Strategy 1: Asynchronous Transaction Enqueuing\n\nRather than processing consumer payments inside the synchronous HTTP request-response thread, our NestJS gateways immediately serialize and drop incoming orders into **Apache Kafka** buffers. The client receives a fast `202 Accepted` receipt with a tracking uuid, establishing a decoupled transaction stream.\n\n```\nClient Gateway ──> [NestJS HTTP API] ──> [Kafka Message Ingest] ──> [Worker Pool]\n```\n\n---\n\n### Architectural Strategy 2: BullMQ Queue-Based Exponential Retry\n\nIf NPCI returns an infrastructure timeout (`ISO 8583: Error 91`), the downstream consumer worker pushes the transaction record into a secondary **BullMQ** queue with custom exponential-backoff configurations:\n\n1. **Phase 1 Retry**: Wait 2 seconds.\n2. **Phase 2 Retry**: Wait 15 seconds.\n3. **Phase 3 Retry**: Wait 5 minutes.\n\nDuring retries, connection pooling is dynamically throttled to prevent MongoDB locking. If all retries fail, the transaction enters an isolated, secure **Dead Letter Queue (DLQ)**, notifying billing operators for manual ledger balancing.\n\n---\n\n### Key Outcomes & Benchmarks\n\n- **Result 1**: Eliminated transaction drops entirely.\n- **Result 2**: Handled spikes of 10,0000+ daily bills with zero connection locks.\n- **Result 3**: Reduced average client HTTP holding times to less than 45ms.\n      "
+    },
+    {
+      "id": 2,
+      "title": "Event-Driven Architectures: Kafka vs. BullMQ",
+      "category": "#KAFKA",
+      "date": "April 14, 2026",
+      "readTime": "5 Min Read",
+      "summary": "Analyzing the precise differences between high-throughput Kafka streaming partitions and the low-overhead Redis BullMQ scheduler for background workers.",
+      "content": "\n### Introduction\n\nIn distributed backend architectures, managing background tasks is critical. Developers often debate between **Apache Kafka** and **BullMQ** (powered by Redis). While both process jobs asynchronously, they are optimized for vastly different system models.\n\n---\n\n### Understanding the Ingestion Philosophy\n\n#### Apache Kafka: Distributed Log Stream\nKafka is a distributed append-only log. It excels at high-throughput event sourcing, processing millions of log particles across parallel cluster partitions. In Kafka, consumers track their own reading progress via offsets.\n\n- **Best For**: Real-time event auditing, logs aggregation, server telemetry streams.\n\n#### BullMQ: High-Fidelity Job Scheduler\nBullMQ is built on Redis. It provides extreme state management, prioritizing delayed executions, job priorities, and parent-child dependencies.\n\n- **Best For**: Email marketing systems, payment retries, resource transcoding jobs.\n\n---\n\n### Head-to-Head Architectural Comparison\n\n| Dimension | Apache Kafka | Redis BullMQ |\n| :--- | :--- | :--- |\n| **Throughput** | 100,000+ messages/sec | 15,000+ jobs/sec |\n| **State Persistence** | Persistent Disk Storage | RAM-bound (Redis) |\n| **Job Scheduling** | Non-trivial / Complex | Built-in (Delayed/Cron) |\n| **Memory Footprint** | Heavy (JVM/Zookeeper) | Lightweight |\n\n---\n\n### Hybrid Integration: The Best of Both Worlds\n\nFor secure financial ledger gateways, we utilize a hybrid system:\n- **Kafka** operates as the primary ledger ingress stream, capturing transaction auditing entries across multiple nodes.\n- **BullMQ** schedules the individual payment retry tasks when third-party servers drop out.\n      "
+    },
+    {
+      "id": 3,
+      "title": "Building Real-Time Telemetry Dashboards with Next.js",
+      "category": "#NEXTJS",
+      "date": "March 02, 2026",
+      "readTime": "4 Min Read",
+      "summary": "Structuring NextJS App Router components alongside WebSockets to render lightweight, high-performance monitoring pages without client hydration delays.",
+      "content": "\n### The Challenge of Real-Time Dashboards\n\nReal-time telemetry dashboards (such as those demonstrating high-concurrency cloud nodes) can easily choke browsers with excessive React re-renders. Every incoming socket packet shouldn't invalidate the entire DOM tree.\n\n---\n\n### Architectural Design: Hydration and State Scoping\n\nIn Next.js, we scope WebGL canvas nodes or high-frequency telemetry counters inside lightweight client components, keeping the heavy dashboard grids as static server-side structures.\n\n#### Step 1: WebSocket Isolation\nEncapsulate the WebSocket state inside dedicated, localized containers:\n\n```tsx\n\"use client\";\nimport { useEffect, useState } from \"react\";\nimport socket from \"./socket-client\";\n\nexport default function ConcurrencyCounter() {\n  const [sessions, setSessions] = useState(0);\n\n  useEffect(() => {\n    socket.on(\"sessions-update\", (data) => setSessions(data.count));\n    return () => { socket.off(\"sessions-update\"); };\n  }, []);\n\n  return <span className=\"font-mono\">{sessions}</span>;\n}\n```\n\n---\n\n### Step 2: Offloading Graphs to Canvas\n\nRather than generating SVG nodes for graph charts, we offload stream histories to direct HTML5 canvas render loops (such as **Chart.js** or **Three.js** buffers), ensuring rendering performance remains constant at 60 FPS.\n      "
+    }
+  ]
+}
