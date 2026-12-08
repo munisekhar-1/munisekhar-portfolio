@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { Terminal, Database, Cloud, Mail, Zap, Layout } from "lucide-react";
+import { Terminal, Database, Cloud, Mail, Zap, Layout, Sparkles } from "lucide-react";
 import TiltCard from "./TiltCard";
 
 interface SkillItem {
@@ -15,7 +15,7 @@ interface SkillCategory {
   title: string;
   categoryKey: string;
   icon: string;
-  accentColor: string; // Tailored silver/gold text
+  accentColor: string;
   skills: SkillItem[];
 }
 
@@ -53,6 +53,8 @@ export default function Skills() {
         return <Terminal className="w-5 h-5 text-foreground" />;
       case "Zap":
         return <Zap className="w-5 h-5 text-titanium-starlight" />;
+      case "Sparkles":
+        return <Sparkles className="w-5 h-5 text-titanium-starlight" />;
       case "Cloud":
         return <Cloud className="w-5 h-5 text-foreground" />;
       case "Database":
@@ -85,7 +87,7 @@ export default function Skills() {
             </h2>
           </div>
           <p className="text-space-gray font-mono text-[11px] max-w-sm mt-4 md:mt-0 uppercase tracking-widest leading-relaxed">
-            Hover over cards to broadcast operational signals that accelerate and glow the central WebGL Ledger Core.
+            Hover over cards to broadcast operational signals to the central WebGL Ledger Core.
           </p>
         </div>
 
@@ -107,35 +109,35 @@ export default function Skills() {
                 onMouseLeave={() => emitSignal(null)}
                 className="h-full"
               >
-                <TiltCard className="neumorphic-3d-raised rounded-3xl h-full" maxRotate={10}>
+                <TiltCard className="neumorphic-3d-raised rounded-3xl h-full" maxRotate={8}>
                   <div className="p-6 flex flex-col justify-between h-full select-text">
                     <div>
                       {/* Category Header */}
-                      <div className="flex items-center justify-between mb-8 border-b border-black/5 pb-4">
+                      <div className="flex items-center justify-between mb-7 border-b border-black/5 pb-4">
                         <div className="flex items-center gap-3">
-                          <div className="p-2 rounded-2xl bg-black/[0.02] border border-black/5">
+                          <div className="p-2 rounded-2xl bg-black/[0.03] border border-black/5">
                             {renderCategoryIcon(category.icon)}
                           </div>
                           <h3 className="font-extrabold text-foreground text-base tracking-tight uppercase">
                             {category.title}
                           </h3>
                         </div>
-                        <span className="font-mono text-[8px] uppercase tracking-wider text-space-gray border border-black/5 px-2 py-0.5 rounded">
-                          NODE // CONNECTED
+                        <span className="font-mono text-[8px] uppercase tracking-wider text-space-gray border border-black/5 px-2 py-0.5 rounded-full">
+                          ACTIVE
                         </span>
                       </div>
 
-                      {/* Skills Loop with SVG progress rings */}
-                      <div className="space-y-5">
+                      {/* Skills Loop with centered SVG progress rings */}
+                      <div className="space-y-4">
                         {category.skills.map((skill) => {
                           const radius = 17;
                           const circumference = 2 * Math.PI * radius;
                           const strokeDashoffset = circumference - (skill.proficiency / 100) * circumference;
 
                           return (
-                            <div key={skill.name} className="flex items-center justify-between group/item">
-                              <div className="flex flex-col">
-                                <span className="text-foreground group-hover/item:text-titanium-starlight font-bold text-xs sm:text-sm transition-colors duration-200">
+                            <div key={skill.name} className="flex items-center justify-between gap-3 group/item">
+                              <div className="flex flex-col min-w-0">
+                                <span className="text-foreground group-hover/item:text-titanium-starlight font-bold text-xs sm:text-sm transition-colors duration-200 truncate">
                                   {skill.name}
                                 </span>
                                 <span className="text-space-gray font-mono text-[9px] tracking-widest uppercase mt-0.5">
@@ -143,23 +145,20 @@ export default function Skills() {
                                 </span>
                               </div>
 
-                              {/* Interactive SVG Progress Ring */}
-                              <div className="relative flex items-center justify-center w-11 h-11">
-                                <svg className="w-11 h-11 transform -rotate-90">
-                                  {/* Track Circle */}
+                              <div className="relative flex items-center justify-center w-11 h-11 flex-shrink-0">
+                                <svg className="w-11 h-11 transform -rotate-90" viewBox="0 0 44 44">
                                   <circle
                                     cx="22"
-                                    cy="24"
+                                    cy="22"
                                     r={radius}
                                     className="stroke-black/5 fill-none"
                                     strokeWidth="2.5"
                                   />
-                                  {/* Animated Value Circle */}
                                   <motion.circle
                                     cx="22"
-                                    cy="24"
+                                    cy="22"
                                     r={radius}
-                                    className="fill-none stroke-foreground"
+                                    className="fill-none stroke-foreground group-hover/item:stroke-titanium-starlight transition-colors duration-200"
                                     strokeWidth="2.5"
                                     strokeDasharray={circumference}
                                     initial={{ strokeDashoffset: circumference }}
@@ -180,8 +179,8 @@ export default function Skills() {
                     </div>
 
                     {/* Bottom tag indicator */}
-                    <div className="mt-8 border-t border-black/5 pt-4 flex justify-between items-center text-[9px] font-mono text-space-gray uppercase tracking-widest">
-                      <span>SYSTEM ID</span>
+                    <div className="mt-7 border-t border-black/5 pt-4 flex justify-between items-center text-[9px] font-mono text-space-gray uppercase tracking-widest">
+                      <span>DOMAIN</span>
                       <span className="text-foreground font-extrabold">{category.categoryKey}</span>
                     </div>
                   </div>

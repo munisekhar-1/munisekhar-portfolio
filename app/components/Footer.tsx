@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { Mail, Phone, Github, ArrowUp, ArrowRight } from "lucide-react";
 
 export default function Footer() {
@@ -9,8 +8,10 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-transparent border-t border-apple-border py-16 px-6 sm:px-12 md:px-24 overflow-hidden">
-      {/* Glow overlay */}
+    <footer
+      id="contact"
+      className="relative bg-transparent border-t border-apple-border py-16 px-6 sm:px-12 md:px-24 overflow-hidden"
+    >
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-titanium-starlight/5 rounded-full filter blur-[150px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto w-full z-10 relative">
@@ -21,29 +22,29 @@ export default function Footer() {
               MUNISEKHAR UDAVALAPATI
             </h3>
             <p className="text-space-gray text-sm max-w-sm leading-relaxed font-mono">
-              Let's construct stable fintech pipes, scale container nodes, and secure cloud microservice grids together.
+              Architecting resilient fintech payment gateways, distributed Kafka pipelines, and compact AI systems.
             </p>
-            <div className="flex gap-4">
+            <div className="flex gap-3">
               <a
-                href="mailto:munisekhar605@gmail.com"
-                className="p-3 rounded-xl bg-black/[0.02] border border-black/[0.05] text-space-gray hover:text-titanium-starlight hover:border-black/10 hover:bg-black/[0.04] transition-all duration-300"
+                href="mailto:munisekharudavalapati@gmail.com"
+                className="p-3 rounded-xl bg-white/60 border border-black/[0.06] text-space-gray hover:text-titanium-starlight hover:border-black/15 hover:bg-white transition-all duration-300 shadow-sm"
                 title="Send Email"
               >
                 <Mail className="w-5 h-5" />
               </a>
               <a
                 href="tel:+919010406195"
-                className="p-3 rounded-xl bg-black/[0.02] border border-black/[0.05] text-space-gray hover:text-titanium-starlight hover:border-black/10 hover:bg-black/[0.04] transition-all duration-300"
+                className="p-3 rounded-xl bg-white/60 border border-black/[0.06] text-space-gray hover:text-titanium-starlight hover:border-black/15 hover:bg-white transition-all duration-300 shadow-sm"
                 title="Call Phone"
               >
                 <Phone className="w-5 h-5" />
               </a>
               <a
-                href="https://github.com/munisekhar605"
+                href="https://github.com/munisekhar-1"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 rounded-xl bg-black/[0.02] border border-black/[0.05] text-space-gray hover:text-titanium-starlight hover:border-black/10 hover:bg-black/[0.04] transition-all duration-300"
-                title="Github Profile"
+                className="p-3 rounded-xl bg-white/60 border border-black/[0.06] text-space-gray hover:text-titanium-starlight hover:border-black/15 hover:bg-white transition-all duration-300 shadow-sm"
+                title="GitHub Profile"
               >
                 <Github className="w-5 h-5" />
               </a>
@@ -56,10 +57,10 @@ export default function Footer() {
               <span className="font-mono text-xs font-bold text-foreground uppercase tracking-wider block mb-4">
                 Active Terminal
               </span>
-              <ul className="space-y-2 text-sm font-mono text-space-gray">
+              <ul className="space-y-2.5 text-sm font-mono text-space-gray">
                 <li className="flex items-center gap-1.5 hover:text-foreground transition-colors duration-200">
                   <ArrowRight className="w-3 h-3 text-titanium-starlight" />
-                  <span>Bangalore, KA, India</span>
+                  <span>Noida, UP, India</span>
                 </li>
                 <li className="flex items-center gap-1.5 hover:text-foreground transition-colors duration-200">
                   <ArrowRight className="w-3 h-3 text-titanium-starlight" />
@@ -67,7 +68,7 @@ export default function Footer() {
                 </li>
                 <li className="flex items-center gap-1.5 hover:text-foreground transition-colors duration-200">
                   <ArrowRight className="w-3 h-3 text-titanium-starlight" />
-                  <span>Available for Contract</span>
+                  <span>Open to Backend &amp; AI Roles</span>
                 </li>
               </ul>
             </div>
@@ -76,15 +77,23 @@ export default function Footer() {
               <span className="font-mono text-xs font-bold text-foreground uppercase tracking-wider block mb-4">
                 Gateway Nodes
               </span>
-              <ul className="space-y-2 text-sm font-mono text-space-gray">
+              <ul className="space-y-2.5 text-sm font-mono text-space-gray">
                 <li>
-                  <a href="https://github.com/munisekhar605" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors duration-200">
+                  <a
+                    href="https://github.com/munisekhar-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-foreground transition-colors duration-200"
+                  >
                     &bull; GitHub Repositories
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:munisekhar605@gmail.com" className="hover:text-foreground transition-colors duration-200">
-                    &bull; Secure Email Server
+                  <a
+                    href="mailto:munisekharudavalapati@gmail.com"
+                    className="hover:text-foreground transition-colors duration-200"
+                  >
+                    &bull; Direct Email
                   </a>
                 </li>
               </ul>
@@ -97,9 +106,9 @@ export default function Footer() {
           <span>&copy; {new Date().getFullYear()} Munisekhar Udavalapati. All Rights Reserved.</span>
           <button
             onClick={scrollToTop}
-            className="flex items-center gap-1.5 bg-black/[0.02] border border-black/[0.05] hover:border-black/10 text-space-gray hover:text-foreground hover:bg-black/[0.04] px-3 py-1.5 rounded-lg transition-all duration-200 cursor-pointer"
+            className="flex items-center gap-1.5 bg-white/60 border border-black/[0.06] hover:border-black/15 text-space-gray hover:text-foreground hover:bg-white px-3.5 py-1.5 rounded-lg transition-all duration-200 cursor-pointer shadow-sm"
           >
-            <span>Return to Core</span>
+            <span>Return to Top</span>
             <ArrowUp className="w-3.5 h-3.5" />
           </button>
         </div>

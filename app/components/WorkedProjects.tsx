@@ -47,7 +47,7 @@ export default function WorkedProjects() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 border-b border-black/5 pb-6">
           <div>
             <span className="text-titanium-starlight font-mono text-[10px] uppercase tracking-[0.25em] block mb-2">
-              05 // Corporate Tenure
+              04 // Corporate Tenure
             </span>
             <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-foreground uppercase">
               WORKED PROJECTS
@@ -73,13 +73,12 @@ export default function WorkedProjects() {
                   key={exp.id}
                   className="neumorphic-3d-raised rounded-3xl overflow-hidden select-text"
                 >
-                  {/* Accordion Trigger Header */}
                   <button
                     onClick={() => setOpenId(isOpen ? null : exp.id)}
                     className="w-full flex items-center justify-between p-6 sm:p-8 bg-black/[0.005] text-left cursor-pointer hover:bg-black/[0.02] transition-colors duration-200"
                   >
                     <div className="flex items-center gap-4 sm:gap-6">
-                      <div className="p-3.5 rounded-2xl bg-black/[0.02] border border-black/5 text-foreground transition-colors group-hover:bg-white/70">
+                      <div className="p-3.5 rounded-2xl bg-black/[0.03] border border-black/5 text-foreground">
                         <Briefcase className="w-5 h-5" />
                       </div>
                       <div>
@@ -87,16 +86,16 @@ export default function WorkedProjects() {
                           {exp.company}
                         </h3>
                         <p className="text-space-gray font-mono text-[10px] uppercase tracking-wider mt-1">
-                          {exp.role} &bull; <span className="text-space-gray/70">{exp.period}</span>
+                          {exp.role} &bull; <span className="text-space-gray/75">{exp.period}</span> &bull;{" "}
+                          <span className="text-titanium-starlight font-bold">{exp.location}</span>
                         </p>
                       </div>
                     </div>
-                    <div className="p-2 rounded-xl bg-black/[0.01] border border-black/5 text-space-gray">
+                    <div className="p-2 rounded-xl bg-black/[0.02] border border-black/5 text-space-gray">
                       {isOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                     </div>
                   </button>
 
-                  {/* Collapsible Content */}
                   <AnimatePresence initial={false}>
                     {isOpen && (
                       <motion.div
@@ -107,10 +106,9 @@ export default function WorkedProjects() {
                         className="overflow-hidden"
                       >
                         <div className="px-6 pb-8 sm:px-8 sm:pb-10 border-t border-black/5 pt-6 space-y-8">
-                          {/* Highlights List */}
                           <div className="space-y-4">
                             <span className="font-mono text-[10px] font-extrabold text-foreground uppercase tracking-widest block">
-                              Key Accomplishments & Responsibilities
+                              Key Accomplishments &amp; Responsibilities
                             </span>
                             <ul className="space-y-3">
                               {exp.highlights.map((h, i) => (
@@ -122,48 +120,35 @@ export default function WorkedProjects() {
                             </ul>
                           </div>
 
-                          {/* Interactive Metrics Block */}
-                          <div>
-                            <div className="flex items-center gap-2 mb-4">
-                              <TrendingUp className="w-4 h-4 text-foreground" />
-                              <span className="font-mono text-[10px] font-extrabold text-foreground uppercase tracking-widest">
-                                Quantifiable Engineering Impact
-                              </span>
-                            </div>
-                            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                              {exp.metrics.map((m, i) => (
-                                <div key={i} className="neumorphic-3d-inset rounded-2xl p-4 flex flex-col justify-center select-text">
-                                  <span className="text-xl sm:text-2xl font-extrabold font-mono text-foreground leading-none">
-                                    {m.value}
-                                  </span>
-                                  <span className="text-[10px] font-bold font-mono text-titanium-starlight uppercase tracking-wider mt-1.5">
-                                    {m.label}
-                                  </span>
-                                  <p className="text-space-gray text-[10px] mt-0.5 leading-snug">
-                                    {m.desc}
-                                  </p>
+                          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            {exp.metrics.map((m, i) => (
+                              <div
+                                key={i}
+                                className="neumorphic-3d-inset p-4 rounded-2xl flex flex-col justify-between"
+                              >
+                                <div className="flex items-center justify-between text-space-gray mb-1">
+                                  <span className="font-mono text-[9px] uppercase tracking-wider">{m.label}</span>
+                                  <TrendingUp className="w-3.5 h-3.5 text-titanium-starlight" />
                                 </div>
-                              ))}
-                            </div>
+                                <span className="font-mono text-2xl font-extrabold text-foreground tracking-tight">
+                                  {m.value}
+                                </span>
+                                <span className="text-[11px] text-space-gray mt-1 leading-snug">{m.desc}</span>
+                              </div>
+                            ))}
                           </div>
 
-                          {/* Awards Box */}
                           {exp.awards && exp.awards.length > 0 && (
-                            <div className="neumorphic-3d-inset rounded-2xl p-4">
-                              <div className="flex items-center gap-2 mb-2">
-                                <Award className="w-4 h-4 text-titanium-starlight" />
-                                <span className="font-mono text-[10px] font-extrabold text-foreground uppercase tracking-widest">
-                                  Corporate Accolades
+                            <div className="pt-2 flex flex-wrap gap-2">
+                              {exp.awards.map((award, i) => (
+                                <span
+                                  key={i}
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-titanium-starlight/10 border border-titanium-starlight/25 text-[10px] font-mono font-bold text-foreground uppercase tracking-wider"
+                                >
+                                  <Award className="w-3.5 h-3.5 text-titanium-starlight" />
+                                  {award}
                                 </span>
-                              </div>
-                              <ul className="space-y-1.5 text-[10px] font-mono text-space-gray uppercase tracking-wider">
-                                {exp.awards.map((a, i) => (
-                                  <li key={i} className="flex items-center gap-2">
-                                    <span className="w-1 h-1 rounded-full bg-titanium-starlight" />
-                                    <span>{a}</span>
-                                  </li>
-                                ))}
-                              </ul>
+                              ))}
                             </div>
                           )}
                         </div>

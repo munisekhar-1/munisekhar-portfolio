@@ -25,8 +25,9 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  title: "Munisekhar Udavalapati | Fintech Microservices Architect",
-  description: "Developer portfolio of Munisekhar Udavalapati, specializing in high-throughput ledger microservices, NPCI payments, and 3D web experiences.",
+  title: "Munisekhar Udavalapati | Backend & AI Systems Engineer",
+  description:
+    "Portfolio of Munisekhar Udavalapati — architecting high-throughput NPCI/BBPS fintech microservices, distributed Kafka pipelines, and compact LLM systems.",
 };
 
 export default function RootLayout({
@@ -40,7 +41,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable} ${oswald.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground relative">
-        {/* Persistent Premium Cloud Background Backdrop */}
+        {/* Persistent Warm Editorial Backdrop */}
         <div className="cloud-bg" aria-hidden="true">
           <div className="cloud-orb-1" />
           <div className="cloud-orb-2" />
